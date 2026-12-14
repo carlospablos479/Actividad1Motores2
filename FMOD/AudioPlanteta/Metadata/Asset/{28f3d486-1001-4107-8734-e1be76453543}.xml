@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{28f3d486-1001-4107-8734-e1be76453543}">
+		<property name="assetPath">
+			<value>Sonidos/Pasos/Tierra/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{ba18b473-9a39-4f8c-949c-8d0541fa35b2}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{434b3301-dacb-4997-b5a1-5bbcec0a3a82}">
+		<property name="assetPath">
+			<value>Sonidos/Ambiente/Rafagas_v2/Rafaga_02.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>4</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{ba18b473-9a39-4f8c-949c-8d0541fa35b2}</destination>
+		</relationship>
+	</object>
+</objects>

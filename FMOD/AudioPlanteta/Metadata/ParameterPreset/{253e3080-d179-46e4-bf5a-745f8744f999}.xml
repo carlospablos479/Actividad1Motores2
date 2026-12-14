@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{253e3080-d179-46e4-bf5a-745f8744f999}">
+		<property name="name">
+			<value>Amenaza</value>
+		</property>
+		<relationship name="folder">
+			<destination>{b85f8f4b-b72d-478e-8119-cce365e29ce6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{1660134f-bd5f-4120-b9e4-6604dd9e8564}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{1660134f-bd5f-4120-b9e4-6604dd9e8564}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

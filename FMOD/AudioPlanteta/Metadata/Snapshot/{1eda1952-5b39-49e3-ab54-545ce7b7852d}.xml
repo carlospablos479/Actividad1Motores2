@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Snapshot" id="{1eda1952-5b39-49e3-ab54-545ce7b7852d}">
+		<property name="name">
+			<value>Activacion_Cristal</value>
+		</property>
+		<relationship name="mixer">
+			<destination>{6f2de3f0-0d05-408d-9b7f-e8d65f5f1a26}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{2b6b3f1e-289f-4cf6-8575-8eb5010e819a}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{7a24abdf-c843-4511-9c0d-30b152e74dec}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{7bea4f15-0ff9-4497-b88a-0e51c2943ad4}</destination>
+		</relationship>
+		<relationship name="snapshotMasterTrack">
+			<destination>{fc50c38e-2946-4652-9d42-a35b38e68eef}</destination>
+		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{94a78625-71f8-4384-8954-0bcd180c7761}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{d7198c3d-15b6-4fbe-ba6a-aaa80b711770}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{2b6b3f1e-289f-4cf6-8575-8eb5010e819a}" />
+	<object class="MarkerTrack" id="{7a24abdf-c843-4511-9c0d-30b152e74dec}" />
+	<object class="Timeline" id="{7bea4f15-0ff9-4497-b88a-0e51c2943ad4}" />
+	<object class="SnapshotMasterTrack" id="{fc50c38e-2946-4652-9d42-a35b38e68eef}" />
+	<object class="SnapshotProperty" id="{94a78625-71f8-4384-8954-0bcd180c7761}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-10</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{acd83de2-272c-4ab0-a552-f96812983eec}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{d7198c3d-15b6-4fbe-ba6a-aaa80b711770}">
+		<relationship name="mixerStrip">
+			<destination>{acd83de2-272c-4ab0-a552-f96812983eec}</destination>
+		</relationship>
+	</object>
+</objects>

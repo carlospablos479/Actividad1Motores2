@@ -1,0 +1,9 @@
+Sonidos Act. 2 Sonido y Música (10008)
+Pasos/Madera: WASD Sound (Free Footstep SFX Bundle) - "Sound effects by WASD Sound"
+Pasos/Arena y Pasos/Armadura: aportados por Carlos (completar fuente)
+Ambiente/VientoDesierto y Rafagas (sacadas de VientoDesiertoTormenta): aportados por Carlos (completar fuente)
+Ambiente/Crujidos 01-06: javierserrat (Freesound) | 07: sit_walk | 08: greg_surr
+Cristal/Cristal_Pad_*: plagasul | Cristal_Carga: javierzumer | Cristal_Energia_corto: lilmati
+Stands/Pocion_Burbujas_loop: ristooooo1 | Libro_Abrir: inspectorj | Yunque_*: mrauralization
+Hoguera_loop: aportado por Carlos (completar fuente)
+Licencias de Freesound: comprobar en cada ficha (CC0 o CC BY).

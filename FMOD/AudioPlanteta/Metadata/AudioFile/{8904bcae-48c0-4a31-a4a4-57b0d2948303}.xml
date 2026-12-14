@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{8904bcae-48c0-4a31-a4a4-57b0d2948303}">
+		<property name="assetPath">
+			<value>Sonidos/Stands/Yunque_Golpe_01.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.2</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{ba18b473-9a39-4f8c-949c-8d0541fa35b2}</destination>
+		</relationship>
+	</object>
+</objects>
